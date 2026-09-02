@@ -180,7 +180,11 @@ export default function Calculator({
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="btn-primary mt-5 w-full"
             >
-              Vraag dit pakket aan
+              <span className="text-center">
+                Vraag dit
+                <br />
+                pakket aan
+              </span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
